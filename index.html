@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PDMX Jeans — Colección Cápsula</title>
+<meta name="description" content="Vintage Mom Jeans, Skinny Verde Militar y Midnight Sapphire — tres piezas exclusivas PDMX Jeans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EEECE4;
+    --ink:#1D1B17;
+    --indigo:#2B3E5C;
+    --olive:#41492F;
+    --sapphire:#1B2340;
+    --silver:#B9BEC7;
+    --line:rgba(29,27,23,0.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3,.display{font-family:'Instrument Serif',serif;font-weight:400;line-height:0.98;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .img-frame{position:relative;overflow:hidden;background:#ddd9cc;}
+  .img-frame img{width:100%;height:100%;object-fit:cover;}
+
+  header{position:sticky;top:0;z-index:80;background:var(--paper);border-bottom:1px solid var(--line);}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:20px 32px;max-width:1280px;margin:0 auto;}
+  .logo{font-family:'Instrument Serif';font-size:26px;letter-spacing:0.01em;}
+  .nav-links{display:flex;gap:28px;align-items:center;}
+  .nav-links a.tag{color:var(--ink);opacity:0.65;}
+  .nav-links a.tag:hover{opacity:1;}
+
+  /* HERO */
+  .hero{padding:110px 32px 90px;max-width:1000px;margin:0 auto;text-align:center;}
+  .hero .tag{color:var(--indigo);margin-bottom:22px;display:block;}
+  .hero h1{font-size:clamp(48px,8vw,110px);}
+  .hero h1 i{font-style:italic;}
+  .hero p{max-width:520px;margin:26px auto 0;color:#54504A;font-size:17px;}
+
+  /* HANGTAG signature element */
+  .hangtag{
+    position:absolute; top:28px; right:28px; z-index:5;
+    background:var(--paper); border:1px solid var(--ink);
+    padding:14px 16px; width:158px;
+    transform:rotate(3deg);
+    box-shadow:3px 4px 0 rgba(0,0,0,0.12);
+  }
+  .hangtag:before{
+    content:''; position:absolute; top:-9px; left:50%; transform:translateX(-50%);
+    width:14px; height:14px; border-radius:50%; border:2px solid var(--ink); background:var(--paper);
+  }
+  .hangtag .tag{font-size:9.5px; opacity:0.6; margin-bottom:6px;}
+  .hangtag .comp{font-size:13px; font-weight:600; line-height:1.4;}
+
+  /* CHAPTER */
+  .chapter{padding:100px 0; position:relative;}
+  .chapter-head{max-width:1280px;margin:0 auto 48px;padding:0 32px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;}
+  .chapter-head .tag{opacity:0.55;margin-bottom:12px;}
+  .chapter-head h2{font-size:clamp(42px,7vw,96px);}
+  .chapter-cta{padding:14px 26px;border:1.5px solid var(--ink);font-family:'IBM Plex Mono';font-size:12px;letter-spacing:0.08em;text-transform:uppercase;white-space:nowrap;}
+  .chapter-cta:hover{background:var(--ink);color:var(--paper);}
+
+  .chapter-hero-img{max-width:1280px;margin:0 auto;padding:0 32px;position:relative;}
+  .chapter-hero-img .img-frame{aspect-ratio:16/8;}
+
+  .chapter-body{max-width:1280px;margin:56px auto 0;padding:0 32px;display:grid;grid-template-columns:1fr 1.4fr;gap:56px;}
+  .chapter-body p{color:#4A473F;font-size:16px;margin-bottom:16px;}
+
+  .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+  .strip .img-frame{aspect-ratio:3/4;}
+  .strip .img-frame:nth-child(2){margin-top:28px;}
+  .strip .img-frame:nth-child(4){margin-top:28px;}
+
+  /* Chapter color washes */
+  .chapter--01{background:var(--paper);}
+  .chapter--01 .chapter-cta:hover{background:var(--indigo);border-color:var(--indigo);}
+  .chapter--02{background:#E4E2D6;}
+  .chapter--02 .chapter-cta{border-color:var(--olive);}
+  .chapter--02 .chapter-cta:hover{background:var(--olive);border-color:var(--olive);color:var(--paper);}
+  .chapter--03{background:var(--sapphire);color:var(--paper);}
+  .chapter--03 p{color:#C7CBDA;}
+  .chapter--03 .chapter-cta{border-color:var(--paper);}
+  .chapter--03 .chapter-cta:hover{background:var(--paper);color:var(--sapphire);}
+  .chapter--03 .hangtag{background:var(--sapphire);border-color:var(--silver);color:var(--paper);}
+  .chapter--03 .hangtag:before{background:var(--sapphire);border-color:var(--silver);}
+
+  /* PROOF */
+  .proof{padding:88px 32px;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .stat-row{display:flex;justify-content:center;gap:64px;flex-wrap:wrap;margin-bottom:56px;}
+  .stat .num{font-family:'Instrument Serif';font-size:52px;}
+  .stat .tag{opacity:0.55;margin-top:2px;}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);max-width:1100px;margin:0 auto;}
+  .review{background:var(--paper);padding:26px;text-align:left;}
+  .review p{font-family:'Instrument Serif';font-style:italic;font-size:19px;margin-bottom:14px;}
+  .review .who{font-family:'IBM Plex Mono';font-size:11px;text-transform:uppercase;letter-spacing:0.08em;opacity:0.6;}
+
+  footer{padding:56px 32px 36px;text-align:center;}
+  .foot-links{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-bottom:26px;}
+  .foot-links a.tag{border-bottom:1px solid var(--ink);padding-bottom:2px;}
+  .social-row{display:flex;gap:16px;justify-content:center;margin-bottom:26px;flex-wrap:wrap;}
+  .social-row a{font-family:'IBM Plex Mono';font-size:11px;text-transform:uppercase;letter-spacing:0.06em;border:1px solid var(--line);padding:8px 16px;}
+  .social-row a:hover{border-color:var(--ink);}
+  footer p{font-size:12px;opacity:0.5;}
+
+  @media(max-width:900px){
+    .chapter-body{grid-template-columns:1fr;gap:32px;}
+    .strip{grid-template-columns:repeat(2,1fr);}
+    .strip .img-frame:nth-child(2),.strip .img-frame:nth-child(4){margin-top:0;}
+    .hangtag{position:static;transform:rotate(-1deg);margin-bottom:20px;width:fit-content;}
+    .chapter-hero-img .hangtag{position:absolute;transform:rotate(3deg);}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">PDMX Jeans</div>
+    <div class="nav-links">
+      <a class="tag" href="https://pdmx-jeans.gregory-f.workers.dev/" target="_blank" rel="noopener">Tienda</a>
+      <a class="tag" href="https://medium.com/@pdmx/las-mejores-marcas-de-jeans-en-m%C3%A9xico-2026-5ed0ff0dfb4e" target="_blank" rel="noopener">Editorial</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <span class="tag">Colección Cápsula — 2026</span>
+  <h1>Tres piezas.<br><i>Una temporada.</i></h1>
+  <p>No sacamos colecciones para llenar un catálogo. Cada pieza aquí responde a algo que notamos que faltaba en el denim mexicano — y la hicimos nosotros mismos, de principio a fin.</p>
+</section>
+
+<!-- CHAPTER 01 — VINTAGE MOM -->
+<section class="chapter chapter--01">
+  <div class="chapter-head">
+    <div>
+      <span class="tag">Pieza 01 — Exclusiva PDMX</span>
+      <h2>Vintage<br>Mom Jeans</h2>
+    </div>
+    <a class="chapter-cta" href="https://pdmx-jeans.gregory-f.workers.dev/" target="_blank" rel="noopener">Ver la Pieza →</a>
+  </div>
+  <div class="chapter-hero-img">
+    <div class="img-frame">
+      <img src="images/JEANS-vintage-AZUL-Clasica-2_5db2bbd0-7069-4476-be57-c638f70e1555__5_.jpg" alt="Vintage Mom Jeans PDMX azul clásico">
+    </div>
+    <div class="hangtag">
+      <div class="tag">PDMX · Edición Única</div>
+      <div class="comp">Corte Mom<br>Lavado Vintage<br>Talle Alto</div>
+    </div>
+  </div>
+  <div class="chapter-body">
+    <div>
+      <p>Diseñado y confeccionado únicamente por PDMX Jeans — no vas a encontrar este corte exacto en ninguna otra tienda mexicana.</p>
+      <p>El lavado vintage azul clásico le da ese carácter de mezclilla que ya trae historia, sin sacrificar la estructura del corte Mom: talle alto, cadera holgada, pierna que se endereza hacia el tobillo.</p>
+      <p>Es la pieza para quien quiere un básico con actitud, no un básico más.</p>
+    </div>
+    <div class="strip">
+      <div class="img-frame"><img src="images/JEANS-vintage-AZUL-Clasica-2_5db2bbd0-7069-4476-be57-c638f70e1555__4_.jpg" alt="Vintage Mom Jeans frente"></div>
+      <div class="img-frame"><img src="images/JEANS-vintage-AZUL-Clasica-2_fe1c0dbd-7a09-4f89-92df-0774a60a1b23__1_.jpg" alt="Vintage Mom Jeans detalle cintura"></div>
+      <div class="img-frame"><img src="images/JEANS-vintage-AZUL-Clasica-2_5db2bbd0-7069-4476-be57-c638f70e1555_1__1_.jpg" alt="Vintage Mom Jeans espalda"></div>
+      <div class="img-frame"><img src="images/JEANS-vintage-AZUL-Clasica-2_5db2bbd0-7069-4476-be57-c638f70e1555__3_.jpg" alt="Vintage Mom Jeans caminando"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAPTER 02 — SKINNY VERDE/NEGRO -->
+<section class="chapter chapter--02">
+  <div class="chapter-head">
+    <div>
+      <span class="tag">Pieza 02 — Denim Premium</span>
+      <h2>Skinny<br>Rotos Hombre</h2>
+    </div>
+    <a class="chapter-cta" href="https://pdmx-jeans.netlify.app/" target="_blank" rel="noopener">Ver la Pieza →</a>
+  </div>
+  <div class="chapter-hero-img">
+    <div class="img-frame">
+      <img src="images/Rotos-Skinny-Jeans-Negros-Para-Hombre_7_1_6788635d-2411-4b11-ac49-88acb5a06a09.webp" alt="Skinny jeans rotos verde militar hombre">
+    </div>
+    <div class="hangtag">
+      <div class="tag">Composición</div>
+      <div class="comp">97% Algodón<br>3% Elastano y Lycra</div>
+    </div>
+  </div>
+  <div class="chapter-body">
+    <div>
+      <p>Verde militar y negro, con rotos estratégicos en la rodilla — denim premium que se ajusta al cuerpo sin perder resistencia.</p>
+      <p>97% algodón y 3% elastano con Lycra: la combinación exacta para un skinny que se siente cómodo desde el primer uso, no uno que tienes que "romper" con el tiempo.</p>
+      <p>Top de la línea en calidad, a un precio que no vas a encontrar en otro lado.</p>
+    </div>
+    <div class="strip">
+      <div class="img-frame"><img src="images/Rotos-Skinny-Jeans-Negros-Para-Hombre_2_05951fe3-5b3b-4e37-8d13-721d05ce769f__1_.jpg" alt="Skinny jeans rotos detalle rodilla"></div>
+      <div class="img-frame"><img src="images/Rotos-Skinny-Jeans-Negros-Para-Hombre_5_1_432f5694-624f-4ca2-b1b2-1a16e17082d1.jpg" alt="Skinny jeans rotos perfil"></div>
+      <div class="img-frame"><img src="images/Rotos-Skinny-Jeans-Negros-Para-Hombre_6_61ee2174-49cd-4218-8224-4527f6267989.webp" alt="Skinny jeans rotos espalda"></div>
+      <div class="img-frame"><img src="images/Rotos-Skinny-Jeans-Negros-Para-Hombre_1_59f88121-bec6-4fbe-a5df-9aac5f68bfd5.webp" alt="Skinny jeans rotos vista lateral"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAPTER 03 — MIDNIGHT SAPPHIRE -->
+<section class="chapter chapter--03">
+  <div class="chapter-head">
+    <div>
+      <span class="tag">Pieza 03 — Edición Limitada</span>
+      <h2>Midnight<br>Sapphire</h2>
+    </div>
+    <a class="chapter-cta" href="https://pdmx-jeans.gregory-f.workers.dev/" target="_blank" rel="noopener">Ver la Pieza →</a>
+  </div>
+  <div class="chapter-hero-img">
+    <div class="img-frame">
+      <img src="images/midnight-sapphire-pdmx-baggy-crysta_2a024fef-88cf-488c-a00c-44ef780cb92c.jpg" alt="Midnight Sapphire jeans PDMX con cristales">
+    </div>
+    <div class="hangtag">
+      <div class="tag">PDMX · Hecho a Mano</div>
+      <div class="comp">Wide Leg<br>Detalle Cristal<br>Azul Zafiro</div>
+    </div>
+  </div>
+  <div class="chapter-body">
+    <div>
+      <p>Diseñado y confeccionado por PDMX Jeans — un azul zafiro profundo cubierto de cristales aplicados a mano, uno por uno.</p>
+      <p>El corte wide leg deja que el brillo se mueva contigo, sin perder la caída estructurada que hace que un pantalón ancho se vea intencional y no solo grande.</p>
+      <p>No es un jean de diario. Es la pieza que guardas para cuando quieres que te vean llegar.</p>
+    </div>
+    <div class="strip">
+      <div class="img-frame"><img src="images/midnight-sapphire-pdmx-baggy-crysta__1_.jpg" alt="Midnight Sapphire detalle cristales"></div>
+      <div class="img-frame"><img src="images/midnight-sapphire-pdmx-baggy-crysta_1aa0fed5-5239-4f74-b4bb-d3fb8cbffeef__1_.jpg" alt="Midnight Sapphire caminando"></div>
+      <div class="img-frame"><img src="images/midnight-sapphire-pdmx-baggy-crysta_1aa0fed5-5239-4f74-b4bb-d3fb8cbffeef.jpg" alt="Midnight Sapphire calle"></div>
+      <div class="img-frame"><img src="images/Rotos-Skinny-Jeans-Negros-Para-Hombre_2_28b53a27-cd31-410b-ae17-b17c7691b5c0.jpg" alt="Skinny jeans rotos detalle adicional"></div>
+    </div>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="stat-row">
+    <div class="stat"><div class="num">4.7</div><div class="tag">Calificación</div></div>
+    <div class="stat"><div class="num">10K+</div><div class="tag">Clientes MX</div></div>
+    <div class="stat"><div class="num">3</div><div class="tag">Piezas Exclusivas</div></div>
+  </div>
+  <div class="reviews">
+    <div class="review">
+      <p>"Son de muy buena calidad. Lo recomiendo."</p>
+      <div class="who">Fabiola Suárez</div>
+    </div>
+    <div class="review">
+      <p>"Tienen ese toque vintage que tanto me gusta, y son súper cómodos."</p>
+      <div class="who">Amigo Pitbull</div>
+    </div>
+    <div class="review">
+      <p>"Me encantan mis skinny jeans, y a mi esposa los baggy jeans."</p>
+      <div class="who">Odi</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-links">
+    <a class="tag" href="https://pdmx-jeans.gregory-f.workers.dev/" target="_blank" rel="noopener">Tienda Principal</a>
+    <a class="tag" href="https://pdmx-jeans.netlify.app/" target="_blank" rel="noopener">Línea Hombre</a>
+    <a class="tag" href="https://medium.com/@pdmx/las-mejores-marcas-de-jeans-en-m%C3%A9xico-2026-5ed0ff0dfb4e" target="_blank" rel="noopener">Editorial</a>
+    <a class="tag" href="https://wellfound.com/company/pdmx-jeans-1" target="_blank" rel="noopener">Empleos</a>
+  </div>
+  <div class="social-row">
+    <a href="https://www.facebook.com/PDMX.Jeans" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/pdmx_jeans/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@pdmxjeans" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://mx.pinterest.com/PDMX_Jeans/" target="_blank" rel="noopener">Pinterest</a>
+    <a href="https://x.com/PDMXJeans" target="_blank" rel="noopener">X</a>
+  </div>
+  <p>© 2026 PDMX Jeans. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
